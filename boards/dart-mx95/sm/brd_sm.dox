@@ -39,15 +39,14 @@
 
 /*!
 
-@defgroup BRD_SM_MX95EVK BOARD_MX95EVK: i.MX95 EVK SM Implementation
+@defgroup BRD_SM_DART_MX95 BOARD_DART_MX95: DART-MX95 SM Implementation
 
-@brief Module for the i.MX95 EVK for the SM.
+@brief Module for the DART-MX95 for the SM.
 
 Board Module
 ============
 
-This port supports i.MX95 on both the LPDDR4X and LPDDR5 EVKs. See
-the @ref PORT_MX95_EVK section for more information.
+This port supports the Variscite DART-MX95.
 
 */
 
