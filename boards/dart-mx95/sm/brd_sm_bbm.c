@@ -507,7 +507,7 @@ static bool days2date(uint32_t days, uint32_t *year, uint32_t *month,
     }
     else
     {
-        /* Set the return code incase value wraps */
+        /* Set the return code in case value wraps */
         rc = false;
     }
 
@@ -666,7 +666,7 @@ static bool date2days(uint32_t year, uint32_t month, uint32_t day,
     uint32_t yoe = 0U;
 
     /*
-     * False Positive: The value of variable year cann't be zero
+     * False Positive: The value of variable year can't be zero
      */
     /* coverity[cert_int30_c_violation:FALSE] */
     newYear = year - ((month <= 2U) ? 1U : 0U);
@@ -693,7 +693,7 @@ static bool date2days(uint32_t year, uint32_t month, uint32_t day,
 
         /*
          * False Positive: moy value will range 1 <=moy <= 12.
-         * Hence, the multiplication with 153 cann't overflow
+         * Hence, the multiplication with 153 can't overflow
          */
         /* coverity[cert_int30_c_violation:FALSE] */
         uint32_t doy = (((153U * moy) + 2U) / 5U) + (day - 1U);
@@ -701,7 +701,7 @@ static bool date2days(uint32_t year, uint32_t month, uint32_t day,
         /*
          * False Positive: yoe is remainder value which will be always
          * less than 400.
-         * Hence, the multiplication with 365 cann't overflow
+         * Hence, the multiplication with 365 can't overflow
          */
         /* coverity[cert_int30_c_violation:FALSE] */
         uint32_t doe = (yoe * 365U) + (yoe / 4U) - (yoe / 100U) + doy;
